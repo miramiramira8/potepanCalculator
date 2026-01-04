@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+/*tableの装飾*/
+table {
+    /*電卓のサイズ*/
+    width: 100px;
+    height: 200px;
+    /*電卓にborderをつける*/
+    border: solid 3px #595858;
+    /*電卓を中央に配置＋上部に余白-->中心による*/
+    margin: 100px auto;
+}
+
+button {
+    /*ボタン一個のサイズ*/
+    width: 70px;
+    height: 70px;
+    /*ボタンの文字の大きさ*/
+    font-size: large;
+    /*ボタンの文字を中央に配置*/
+    text-align: center;
+    /*ボタンの文字を縦方向にも中央に配置*/
+    vertical-align: middle;
+    /*ボタンの背景色*/
+    background-color: #ffffff;
+    /*マウスカーソルをポインターに変更*/
+    cursor: pointer;
+}
+
+div {
+    height: 2vw;
+    padding: 10px;
+    font-size: 24px;
+    text-align: right;
+    border: 1px solid #ccc;
+}
